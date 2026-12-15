@@ -5,17 +5,17 @@ Sistem informasi kearsipan digital untuk memindai, menyimpan, dan mencari dokume
 ## Anggota
 | NIM | Nama | Peran (Tabel 0) |
 |-----|------|-----------------|
-| | | Penulis ADR / Koordinator |
-| | | Analis Kebutuhan |
-| | | Analis Solusi & Biaya |
-| | | Perancang Diagram |
+| 24161562003 | Pixel Yoga Pratama | Penulis ADR / Koordinator |
+| 24161562022 | M. Nur Ismoyo | Analis Kebutuhan |
+| 24161562026 | Dafan Andriansyah | Analis Solusi & Biaya |
+| 24161562029 | Bagus Permadi | Perancang Diagram |
 
 ## Aplikasi dasar
-Menggunakan kerangka Laravel (PHP 8.2) dengan container Docker dan manifest Kubernetes, dipilih karena struktur MVC yang rapi untuk pengelolaan metadata arsip dan integrasi penyimpanan file jangka panjang.
+Menggunakan aplikasi buku tamu PHP sederhana (repo P7) dengan `Dockerfile`, `docker-compose.yml`, dan manifest Kubernetes `k8s/app.yaml` (P8), dipilih karena ringan dan siap dijalankan untuk pengukuran awal sebelum pengembangan fitur kasus secara bertahap.
 
 ## Cara menjalankan
 - Docker compose (P7): `docker compose up -d --build`, buka `http://localhost:8080`
-- Kubernetes (P8): manifest di `k8s/app.yaml` (`kubectl apply -f k8s/app.yaml`)
+- Kubernetes (P8): manifest di `k8s/app.yaml`
 
 ## Dokumen desain
 - [Kebutuhan](docs/kebutuhan.md) · [Keputusan](docs/keputusan.md)

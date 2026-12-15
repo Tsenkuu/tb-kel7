@@ -1,6 +1,6 @@
 .git
 .env
-vendor
-node_modules
-storage/logs/*.log
-database/*.sqlite
+data/
+k8s/
+README.md
+*.md
